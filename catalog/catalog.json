@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-11-28T18:17:01Z",
+  "updated": "2026-11-28T20:28:02Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -300,10 +300,10 @@
           "id": "undirheim-12",
           "number": 12,
           "title": "Chapter 12: Barter Stones",
-          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/undirheim-12.jpg",
-          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Undirheim_Ch12.cbz",
-          "file": "Undirheim_Ch12.cbz",
-          "size": 7312518,
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/undirheim-12_v2.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Undirheim_Ch12_v2.cbz",
+          "file": "Undirheim_Ch12_v2.cbz",
+          "size": 7085881,
           "pages": 19,
           "published": "2026-11-28"
         }
