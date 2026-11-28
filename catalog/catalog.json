@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-11-28T20:28:02Z",
+  "updated": "2026-11-28T20:49:11Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -279,9 +279,9 @@
           "number": 10,
           "title": "Chapter 10: Surface-Blood",
           "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/undirheim-10_v2.jpg",
-          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Undirheim_Ch10_v2.cbz",
-          "file": "Undirheim_Ch10_v2.cbz",
-          "size": 8800459,
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Undirheim_Ch10_v3.cbz",
+          "file": "Undirheim_Ch10_v3.cbz",
+          "size": 8804662,
           "pages": 19,
           "published": "2026-11-24"
         },
