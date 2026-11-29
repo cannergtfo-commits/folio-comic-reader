@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-11-29T18:48:48Z",
+  "updated": "2026-11-29T20:13:18Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -162,10 +162,10 @@
           "id": "dead-letter-riders-4",
           "number": 4,
           "title": "Chapter 4: Clear-Sky Flood",
-          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/dead-letter-riders-4.jpg",
-          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/DeadLetterRiders_Ch4.cbz",
-          "file": "DeadLetterRiders_Ch4.cbz",
-          "size": 6201436,
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/dead-letter-riders-4_v2.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/DeadLetterRiders_Ch4_v2.cbz",
+          "file": "DeadLetterRiders_Ch4_v2.cbz",
+          "size": 5998352,
           "pages": 15,
           "published": "2026-11-29"
         }
