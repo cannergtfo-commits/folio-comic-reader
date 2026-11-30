@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-11-29T20:13:18Z",
+  "updated": "2026-11-30T18:03:01Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -328,6 +328,17 @@
           "size": 8427163,
           "pages": 19,
           "published": "2026-11-29"
+        },
+        {
+          "id": "undirheim-14",
+          "number": 14,
+          "title": "Chapter 14: Hold the Door",
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/undirheim-14.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Undirheim_Ch14.cbz",
+          "file": "Undirheim_Ch14.cbz",
+          "size": 8895998,
+          "pages": 19,
+          "published": "2026-11-30"
         }
       ]
     }
