@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-12-05T08:49:26Z",
+  "updated": "2026-12-05T08:51:59Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -174,9 +174,9 @@
           "number": 5,
           "title": "Chapter 5: The Man With the Umbrella",
           "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/dead-letter-riders-5.jpg",
-          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/DeadLetterRiders_Ch5.cbz",
-          "file": "DeadLetterRiders_Ch5.cbz",
-          "size": 5688336,
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/DeadLetterRiders_Ch5_v2.cbz",
+          "file": "DeadLetterRiders_Ch5_v2.cbz",
+          "size": 5686824,
           "pages": 15,
           "published": "2026-12-05"
         }
