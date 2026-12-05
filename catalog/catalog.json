@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-11-30T18:03:01Z",
+  "updated": "2026-12-05T08:49:26Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -350,6 +350,17 @@
           "size": 8895998,
           "pages": 19,
           "published": "2026-11-30"
+        },
+        {
+          "id": "undirheim-15",
+          "number": 15,
+          "title": "Chapter 15: Five Shards",
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/undirheim-15.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Undirheim_Ch15.cbz",
+          "file": "Undirheim_Ch15.cbz",
+          "size": 8457675,
+          "pages": 19,
+          "published": "2026-12-05"
         }
       ]
     }
