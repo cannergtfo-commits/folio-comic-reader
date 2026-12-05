@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-12-05T08:51:59Z",
+  "updated": "2026-12-05T10:31:20Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -359,6 +359,33 @@
           "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Undirheim_Ch15.cbz",
           "file": "Undirheim_Ch15.cbz",
           "size": 8457675,
+          "pages": 19,
+          "published": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "joyriders",
+      "title": "JOYRIDERS",
+      "author": "Manga-chan",
+      "description": "They borrowed a spaceship. The solar system borrowed them back. Five bored friends in a chrome-and-cornfield future Kansas find an antique starship sitting unlocked on the county star pad, take it for one quick spin to watch the Earth rise from the Moon... and the ship has other plans. A sci-fi road-trip comedy through the solar system's wildest wonders.",
+      "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/joyriders.jpg",
+      "tags": [
+        "sci-fi",
+        "adventure",
+        "comedy",
+        "black & white",
+        "original"
+      ],
+      "chapters": [
+        {
+          "id": "joyriders-1",
+          "number": 1,
+          "title": "Chapter 1: Nothing Ever Happens",
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/joyriders-1.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Joyriders_Ch1.cbz",
+          "file": "Joyriders_Ch1.cbz",
+          "size": 7515803,
           "pages": 19,
           "published": "2026-12-05"
         }
