@@ -168,6 +168,17 @@
           "size": 5998352,
           "pages": 15,
           "published": "2026-11-29"
+        },
+        {
+          "id": "dead-letter-riders-5",
+          "number": 5,
+          "title": "Chapter 5: The Man With the Umbrella",
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/dead-letter-riders-5.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/DeadLetterRiders_Ch5.cbz",
+          "file": "DeadLetterRiders_Ch5.cbz",
+          "size": 5688336,
+          "pages": 15,
+          "published": "2026-12-05"
         }
       ]
     },
