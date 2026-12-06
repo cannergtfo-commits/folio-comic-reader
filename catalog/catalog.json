@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-12-06T19:07:13Z",
+  "updated": "2026-12-06T19:37:17Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -372,6 +372,17 @@
           "size": 8457675,
           "pages": 19,
           "published": "2026-12-05"
+        },
+        {
+          "id": "undirheim-16",
+          "number": 16,
+          "title": "Chapter 16: Dvergheim",
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/undirheim-16.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Undirheim_Ch16.cbz",
+          "file": "Undirheim_Ch16.cbz",
+          "size": 7921449,
+          "pages": 19,
+          "published": "2026-12-06"
         }
       ]
     },
