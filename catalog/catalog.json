@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-12-05T10:31:20Z",
+  "updated": "2026-12-06T19:07:13Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -179,6 +179,17 @@
           "size": 5686824,
           "pages": 15,
           "published": "2026-12-05"
+        },
+        {
+          "id": "dead-letter-riders-6",
+          "number": 6,
+          "title": "Chapter 6: Reply Optional",
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/dead-letter-riders-6.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/DeadLetterRiders_Ch6.cbz",
+          "file": "DeadLetterRiders_Ch6.cbz",
+          "size": 5668430,
+          "pages": 15,
+          "published": "2026-12-06"
         }
       ]
     },
