@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-12-06T19:37:17Z",
+  "updated": "2026-12-23T22:08:15Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -108,6 +108,17 @@
           "size": 15577129,
           "pages": 13,
           "published": "2026-11-22"
+        },
+        {
+          "id": "lyra-bw-9",
+          "number": 9,
+          "title": "Chapter 9: Where Dragons Sleep",
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/lyra-bw-9.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Lyra_Ch9_BW.cbz",
+          "file": "Lyra_Ch9_BW.cbz",
+          "size": 16143484,
+          "pages": 13,
+          "published": "2026-12-23"
         }
       ]
     },
