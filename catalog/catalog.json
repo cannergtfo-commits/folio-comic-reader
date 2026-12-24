@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-12-23T22:08:15Z",
+  "updated": "2026-12-24T00:47:28Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -201,6 +201,17 @@
           "size": 5668430,
           "pages": 15,
           "published": "2026-12-06"
+        },
+        {
+          "id": "dead-letter-riders-7",
+          "number": 7,
+          "title": "Chapter 7: Addressee Unknown",
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/dead-letter-riders-7.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/DeadLetterRiders_Ch7.cbz",
+          "file": "DeadLetterRiders_Ch7.cbz",
+          "size": 15427477,
+          "pages": 15,
+          "published": "2026-12-23"
         }
       ]
     },
@@ -394,6 +405,17 @@
           "size": 7921449,
           "pages": 19,
           "published": "2026-12-06"
+        },
+        {
+          "id": "undirheim-17",
+          "number": 17,
+          "title": "Chapter 17: The Cog Gate",
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/undirheim-17.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Undirheim_Ch17.cbz",
+          "file": "Undirheim_Ch17.cbz",
+          "size": 24739918,
+          "pages": 19,
+          "published": "2026-12-23"
         }
       ]
     },
