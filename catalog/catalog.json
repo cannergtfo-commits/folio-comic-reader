@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2026-12-30T02:33:41Z",
+  "updated": "2027-01-01T22:40:41Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -130,6 +130,17 @@
           "size": 16872335,
           "pages": 13,
           "published": "2026-12-29"
+        },
+        {
+          "id": "lyra-bw-11",
+          "number": 11,
+          "title": "Chapter 11: Dressed to Steal",
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/lyra-bw-11.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Lyra_Ch11_BW.cbz",
+          "file": "Lyra_Ch11_BW.cbz",
+          "size": 16838010,
+          "pages": 13,
+          "published": "2027-01-01"
         }
       ]
     },
