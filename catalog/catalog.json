@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "Blazar Reader Library",
   "publisher": "Blazar Force",
-  "updated": "2027-01-02T05:29:08Z",
+  "updated": "2027-01-02T06:23:46Z",
   "app": {
     "version": "1.5",
     "versionCode": 6,
@@ -481,10 +481,10 @@
     },
     {
       "id": "plainclothes",
-      "title": "PLAINCLOTHES: 1931",
+      "title": "THE UNBOUGHT",
       "author": "Manga-chan",
       "description": "Chicago, 2030. A senator dies in a locked room and the city's AI police rule it a suicide in four minutes. One auditor breaks into a sealed biotech vault and wakes the one cop who could never be bought: a 1931 plainclothes detective whose old vow still stands. A hard-boiled noir of rain, neon and crimson. Based on the public domain 1931 strips by Chester Gould. Not affiliated with Tribune.",
-      "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/plainclothes.jpg",
+      "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/unbought.jpg",
       "tags": [
         "noir",
         "crime",
@@ -497,10 +497,10 @@
           "id": "plainclothes-1",
           "number": 1,
           "title": "Chapter 1: The Trueheart Vow",
-          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/plainclothes-1.jpg",
-          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/Plainclothes_Ch1.cbz",
-          "file": "Plainclothes_Ch1.cbz",
-          "size": 23020808,
+          "cover": "https://raw.githubusercontent.com/cannergtfo-commits/folio-comic-reader/main/catalog/covers/unbought-1.jpg",
+          "cbz": "https://github.com/cannergtfo-commits/folio-comic-reader/releases/download/library/The_Unbought_Ch1.cbz",
+          "file": "The_Unbought_Ch1.cbz",
+          "size": 23011728,
           "pages": 17,
           "published": "2027-01-01"
         }
